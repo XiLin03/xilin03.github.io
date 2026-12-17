@@ -19,11 +19,13 @@ type Publication = {
 };
 
 export const publications: Publication[] = [
+  { title: 'WASD++: Writing Agents Steer Self-Improving Dreams', authors: ['Xi Lin', 'Zhixu Li', 'Wenqian Zhang', 'Zhenghao Ni', 'Dayong Fang', 'Junge Zhang', 'Jiachen Li'], venue: 'RSS 2027 · Under Review', role: 'Project lead', url: '' },
+  { title: 'WASD+: Multimodal Guidance Mid-Training for World Action Models', authors: ['Xi Lin', 'et al.'], venue: 'ICML 2027 · In Submission', role: 'Project lead', url: '' },
   { title: 'WASD: Writing Agents Steer Dreams', authors: ['Xi Lin', 'Wenqian Zhang', 'Zhixu Li', 'Zhenghao Ni', 'Dayong Fang', 'Jiachen Li'], venue: 'Under Review', role: 'Project lead', url: 'https://arxiv.org/abs/2612.02446', page: 'https://wasd-tasl.github.io/' },
-  { title: 'Utility-WAM: Correcting Future-Induced Action Changes', authors: ['Feihong Zhang', 'Xi Lin', 'Yulong Shi', 'Zuxing Lu', 'Yanghong Mei', 'Zhaopeng Gu', 'Tingyu Yuan', 'Zihao Liang', 'Yinuo Wang', 'Zhaowen Li'], venue: 'ICLR 2027 · Under Review', url: 'https://arxiv.org/abs/2610.39367' },
-  { title: 'ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models', authors: ['Xi Lin', 'Feihong Zhang', 'Yulong Shi', 'Yanghong Mei', 'Zuxing Lu', 'Xiaofan Zhu', 'Zihao Liang', 'Zhirui Gao', 'Zhaowen Li'], venue: 'ICLR 2027 · Under Review', url: 'https://arxiv.org/abs/2609.33944' },
-  { title: 'Dual-Anchoring: Addressing State Drift in Vision-Language Navigation', authors: ['Kangyi Wu', 'Pengna Li', 'Kailin Lyu', 'Xi Lin', 'Lin Zhao', 'Qingrong He', 'Jinjun Wang', 'Jianyi Liu'], venue: 'ECCV 2026', url: 'https://arxiv.org/abs/2604.17473' },
+  { title: 'Utility-WAM: Correcting Future-Induced Action Changes', authors: ['Feihong Zhang', 'Xi Lin', 'Yulong Shi', 'Zuxing Lu', 'Yanghong Mei', 'Zhaopeng Gu', 'Tingyu Yuan', 'Zihao Liang', 'Yinuo Wang', 'Zhaowen Li'], venue: 'ICLR 2027', url: 'https://arxiv.org/abs/2610.39367' },
+  { title: 'ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models', authors: ['Xi Lin', 'Feihong Zhang', 'Yulong Shi', 'Yanghong Mei', 'Zuxing Lu', 'Xiaofan Zhu', 'Zihao Liang', 'Zhirui Gao', 'Zhaowen Li'], venue: 'ICLR 2027', url: 'https://arxiv.org/abs/2609.33944' },
   { title: 'RepNWM: Effective Representation Modeling and Exploitation for Navigation World Action Models', authors: ['Yanghong Mei', 'Longteng Guo', 'MingMing Yu', 'Xi Lin', 'Guiyu Zhao', 'Feihong Zhang', 'Xingjian He', 'Jianzhang Yang', 'Peng Su', 'Zhaowen Li', 'Jing Liu'], venue: 'CVPR 2027 · Under Review', url: '', openreview: '' },
+  { title: 'Dual-Anchoring: Addressing State Drift in Vision-Language Navigation', authors: ['Kangyi Wu', 'Pengna Li', 'Kailin Lyu', 'Xi Lin', 'Lin Zhao', 'Qingrong He', 'Jinjun Wang', 'Jianyi Liu'], venue: 'ECCV 2026', url: 'https://arxiv.org/abs/2604.17473' },
   { title: 'BAT-Nav: Belief-Based Arbitration and Termination via Remaining Discoverability in Multi-Goal Semantic Navigation', authors: ['Xi Lin', 'Kangyi Wu', 'Jiayi Li', 'Jiaqiao Tang', 'Qingrong He', 'Lin Zhao'], venue: 'ICRA 2027 · Under Review', url: 'https://arxiv.org/abs/2605.16932' },
 ];
 // Contribution symbols follow official papers or author-confirmed submission details.
