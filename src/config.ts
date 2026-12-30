@@ -24,6 +24,7 @@ export const publications: Publication[] = [
   { title: 'Utility-WAM: Correcting Future-Induced Action Changes', authors: ['Feihong Zhang', 'Xi Lin', 'Yulong Shi', 'Zuxing Lu', 'Yanghong Mei', 'Zhaopeng Gu', 'Tingyu Yuan', 'Zihao Liang', 'Yinuo Wang', 'Zhaowen Li'], venue: 'ICLR 2027', url: 'https://arxiv.org/abs/2610.39367' },
   { title: 'ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models', authors: ['Xi Lin', 'Feihong Zhang', 'Yulong Shi', 'Yanghong Mei', 'Zuxing Lu', 'Xiaofan Zhu', 'Zihao Liang', 'Zhirui Gao', 'Zhaowen Li'], venue: 'ICLR 2027', url: 'https://arxiv.org/abs/2609.33944' },
   { title: 'Dual-Anchoring: Addressing State Drift in Vision-Language Navigation', authors: ['Kangyi Wu', 'Pengna Li', 'Kailin Lyu', 'Xi Lin', 'Lin Zhao', 'Qingrong He', 'Jinjun Wang', 'Jianyi Liu'], venue: 'ECCV 2026', url: 'https://arxiv.org/abs/2604.17473' },
+  { title: 'LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models', authors: ['LoongForge Team, Baidu'], venue: 'Technical Report, 2026', url: 'https://arxiv.org/abs/2611.25460' },
   { title: 'BAT-Nav: Belief-Based Arbitration and Termination via Remaining Discoverability in Multi-Goal Semantic Navigation', authors: ['Xi Lin', 'Kangyi Wu', 'Jiayi Li', 'Jiaqiao Tang', 'Qingrong He', 'Lin Zhao'], venue: 'ICRA 2027 · Under Review', url: 'https://arxiv.org/abs/2605.16932' },
 ];
 // Contribution symbols follow official papers or author-confirmed submission details.
@@ -35,6 +36,7 @@ export const contributionMarks: Record<string, Record<string, string>> = {
   'RepNWM: Effective Representation Modeling and Exploitation for Navigation World Action Models': { 'Yanghong Mei': '*', 'Longteng Guo': '*', 'MingMing Yu': '*' },
 };
 export const experience = [
+  { org: 'Baidu', team: 'Baige - LoongForge Team', role: 'Research Intern', focus: 'Unified VLA Pretraining & Co-Training', date: 'Dec 2026 – Present', logo: '/logos/baidu.svg' },
   { org: 'Huawei', team: 'Automotive BU', role: 'Research Scientist Intern', focus: 'World-Action Model Pretraining & Representation Learning', date: 'Apr 2026 – Sep 2026', logo: '/logos/huawei.svg' },
   { org: 'JD.com', team: 'Explore Academy', role: 'Research Scientist Intern', focus: 'Vision-Language Navigation & Embodied Decision-Making', date: 'Nov 2025 – Apr 2026', logo: '/logos/jd.svg' },
   { org: 'Xiaomi', team: 'Robotics Department', role: 'Robotics Engineering Intern', focus: 'Humanoid Whole-Body Control', date: 'Aug 2025 – Nov 2025', logo: '/logos/xiaomi.svg' },
