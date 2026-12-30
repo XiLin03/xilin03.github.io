@@ -9,6 +9,7 @@ export const siteConfig = {
   },
 };
 type Publication = {
+  group: string;
   title: string;
   authors: string[];
   venue: string;
@@ -20,14 +21,21 @@ type Publication = {
   openreview?: string;
 };
 
+export const publicationGroups = [
+  { name: 'Technical Report', open: true },
+  { name: 'Agentic Robotics', open: true },
+  { name: 'World Action Models', open: true },
+  { name: 'Navigation', open: false },
+];
+
 export const publications: Publication[] = [
-  { title: 'LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models', authors: ['LoongForge Team, Baidu'], venue: 'Technical Report, 2026', url: 'https://arxiv.org/abs/2611.25460', page: 'https://baidu-baige.github.io/LoongForge/', github: 'https://github.com/baidu-baige/LoongForge', huggingface: 'https://huggingface.co/LoongForge' },
-  { title: 'WASD++: Writing Agents Steer Self-Improving Dreams', authors: ['Xi Lin', 'Zhixu Li', 'Wenqian Zhang', 'Zhenghao Ni', 'Dayong Fang', 'Junge Zhang', 'Jiachen Li'], venue: 'RSS 2027 · Under Review', role: 'Project lead', url: '' },
-  { title: 'WASD: Writing Agents Steer Dreams', authors: ['Xi Lin', 'Wenqian Zhang', 'Zhixu Li', 'Zhenghao Ni', 'Dayong Fang', 'Jiachen Li'], venue: 'Under Review', role: 'Project lead', url: 'https://arxiv.org/abs/2612.02446', page: 'https://wasd-tasl.github.io/' },
-  { title: 'Utility-WAM: Correcting Future-Induced Action Changes', authors: ['Feihong Zhang', 'Xi Lin', 'Yulong Shi', 'Zuxing Lu', 'Yanghong Mei', 'Zhaopeng Gu', 'Tingyu Yuan', 'Zihao Liang', 'Yinuo Wang', 'Zhaowen Li'], venue: 'ICLR 2027', url: 'https://arxiv.org/abs/2610.39367' },
-  { title: 'ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models', authors: ['Xi Lin', 'Feihong Zhang', 'Yulong Shi', 'Yanghong Mei', 'Zuxing Lu', 'Xiaofan Zhu', 'Zihao Liang', 'Zhirui Gao', 'Zhaowen Li'], venue: 'ICLR 2027', url: 'https://arxiv.org/abs/2609.33944' },
-  { title: 'Dual-Anchoring: Addressing State Drift in Vision-Language Navigation', authors: ['Kangyi Wu', 'Pengna Li', 'Kailin Lyu', 'Xi Lin', 'Lin Zhao', 'Qingrong He', 'Jinjun Wang', 'Jianyi Liu'], venue: 'ECCV 2026', url: 'https://arxiv.org/abs/2604.17473' },
-  { title: 'BAT-Nav: Belief-Based Arbitration and Termination via Remaining Discoverability in Multi-Goal Semantic Navigation', authors: ['Xi Lin', 'Kangyi Wu', 'Jiayi Li', 'Jiaqiao Tang', 'Qingrong He', 'Lin Zhao'], venue: 'ICRA 2027 · Under Review', url: 'https://arxiv.org/abs/2605.16932' },
+  { group: 'Technical Report', title: 'LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models', authors: ['LoongForge Team, Baidu'], venue: 'Technical Report, 2026', url: 'https://arxiv.org/abs/2611.25460', page: 'https://baidu-baige.github.io/LoongForge/', github: 'https://github.com/baidu-baige/LoongForge', huggingface: 'https://huggingface.co/LoongForge' },
+  { group: 'Agentic Robotics', title: 'WASD++: Writing Agents Steer Self-Improving Dreams', authors: ['Xi Lin', 'Zhixu Li', 'Wenqian Zhang', 'Zhenghao Ni', 'Dayong Fang', 'Junge Zhang', 'Jiachen Li'], venue: 'RSS 2027 · Under Review', role: 'Project lead', url: '' },
+  { group: 'Agentic Robotics', title: 'WASD: Writing Agents Steer Dreams', authors: ['Xi Lin', 'Wenqian Zhang', 'Zhixu Li', 'Zhenghao Ni', 'Dayong Fang', 'Jiachen Li'], venue: 'Under Review', role: 'Project lead', url: 'https://arxiv.org/abs/2612.02446', page: 'https://wasd-tasl.github.io/' },
+  { group: 'World Action Models', title: 'Utility-WAM: Correcting Future-Induced Action Changes', authors: ['Feihong Zhang', 'Xi Lin', 'Yulong Shi', 'Zuxing Lu', 'Yanghong Mei', 'Zhaopeng Gu', 'Tingyu Yuan', 'Zihao Liang', 'Yinuo Wang', 'Zhaowen Li'], venue: 'ICLR 2027', url: 'https://arxiv.org/abs/2610.39367' },
+  { group: 'World Action Models', title: 'ReSync: Re-Aligning the Two Clocks of Asynchronous World-Action Models', authors: ['Xi Lin', 'Feihong Zhang', 'Yulong Shi', 'Yanghong Mei', 'Zuxing Lu', 'Xiaofan Zhu', 'Zihao Liang', 'Zhirui Gao', 'Zhaowen Li'], venue: 'ICLR 2027', url: 'https://arxiv.org/abs/2609.33944' },
+  { group: 'Navigation', title: 'Dual-Anchoring: Addressing State Drift in Vision-Language Navigation', authors: ['Kangyi Wu', 'Pengna Li', 'Kailin Lyu', 'Xi Lin', 'Lin Zhao', 'Qingrong He', 'Jinjun Wang', 'Jianyi Liu'], venue: 'ECCV 2026', url: 'https://arxiv.org/abs/2604.17473' },
+  { group: 'Navigation', title: 'BAT-Nav: Belief-Based Arbitration and Termination via Remaining Discoverability in Multi-Goal Semantic Navigation', authors: ['Xi Lin', 'Kangyi Wu', 'Jiayi Li', 'Jiaqiao Tang', 'Qingrong He', 'Lin Zhao'], venue: 'ICRA 2027 · Under Review', url: 'https://arxiv.org/abs/2605.16932' },
 ];
 // Contribution symbols follow official papers or author-confirmed submission details.
 export const contributionMarks: Record<string, Record<string, string>> = {
